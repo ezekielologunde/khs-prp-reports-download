@@ -2,7 +2,7 @@
 
 Windows app. This page holds the installer only.
 
-**[Download the installer](https://github.com/ezekielologunde/khs-prp-reports-download/releases/latest/download/KHS-PRP-Reports-Setup.exe)** (about 124 MB)
+**[Download the installer](https://github.com/ezekielologunde/khs-prp-reports-download/releases/latest/download/KHS-PRP-Reports-Setup.exe)** (version 3.8.1, about 119 MB)
 
 ## Install
 
@@ -15,3 +15,8 @@ Windows app. This page holds the installer only.
 * The app has no password of its own. Use it only in your own Windows account with a password, and lock the PC when you step away.
 * It starts empty. Reports and records stay on your PC.
 * Never upload client files here.
+
+## Updates
+
+* From 3.8.1 on, the app looks for a new version when it opens and once a day. Choose **Restart to update** or **Later**.
+* If you have 3.6.1, close the app and install the version above once by hand. Your records stay.
