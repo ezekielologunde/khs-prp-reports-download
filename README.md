@@ -2,7 +2,7 @@
 
 Windows app. This page holds the installer only.
 
-**[Download the installer](https://github.com/ezekielologunde/khs-prp-reports-download/releases/latest/download/KHS-PRP-Reports-Setup.exe)** (version 3.8.1, about 119 MB)
+**[Download the installer](https://github.com/ezekielologunde/khs-prp-reports-download/releases/latest/download/KHS-PRP-Reports-Setup.exe)** (version 4.1.1, about 119 MB)
 
 ## Install
 
